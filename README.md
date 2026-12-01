@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1479852665.svg)](https://doi.org/10.5281/zenodo.24730997)
+
 # Empirical Audit of Vacuous Abstractions and Semantic Bloat in LLM-Generated Formal Proofs
 
 ## Abstract
