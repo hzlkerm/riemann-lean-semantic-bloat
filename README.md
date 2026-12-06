@@ -38,3 +38,20 @@ The repository previously highlighted `OverIx.lean` (lines 19–55) for contextu
 - [Reproducibility](docs/reproducibility.md) provides a run-record checklist.
 
 **Interpretation warning:** “flagged” means that a configured text pattern was detected. It does not mean “proven vacuous”, “invalid”, or “mathematically empty”. The scanner's current comment handling is approximate and does not correctly model nested Lean block comments. Counts are line matches, not token-occurrence counts.
+
+
+## Topics and discoverability
+
+This repository is relevant to research and tooling around Lean 4, formal verification, theorem proving, large language models, static source analysis, and reproducible research. Its scanner provides lexical screening only; findings require contextual and, where appropriate, Lean-level validation.
+
+Suggested GitHub repository topics (add these in the repository's **About → Topics** field):
+
+`lean4` · `formal-verification` · `theorem-proving` · `large-language-models` · `static-analysis` · `program-analysis` · `reproducible-research` · `mathematics`
+
+## Cite this work
+
+The repository includes [CITATION.cff](CITATION.cff) for citation metadata. The archived research record is available through the [Zenodo DOI](https://doi.org/10.5281/zenodo.24730997).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance on reproducibility, tests, and scientific claim standards.
