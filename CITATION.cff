@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository or its audit methodology, please cite the Zenodo record."
+title: "Empirical Audit of Vacuous Abstractions and Semantic Bloat in LLM-Generated Formal Proofs"
+type: software
+authors:
+  - family-names: Keser
+    given-names: Gökhan
+repository-code: "https://github.com/hzlkerm/riemann-lean-semantic-bloat"
+url: "https://doi.org/10.5281/zenodo.24730997"
+keywords:
+  - Lean 4
+  - formal verification
+  - theorem proving
+  - large language models
+  - static analysis
+  - reproducible research
